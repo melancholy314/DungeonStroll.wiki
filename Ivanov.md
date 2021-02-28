@@ -6,4 +6,4 @@
 
 ## Сделал:
 
-1. Работа над [wiki](https://github.com/melancholy314/DungeonStroll/wiki).
+1. Создание [wiki](https://github.com/melancholy314/DungeonStroll/wiki).
