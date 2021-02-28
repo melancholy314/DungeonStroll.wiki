@@ -20,7 +20,7 @@
 
 ## Команда проекта:
 
-[Ivanov](https://github.com/melancholy314/DungeonStroll/wiki/Ivanov) - программист
+[Ivanov](https://github.com/melancholy314/DungeonStroll/wiki/Ivanov) - главный разработчик
 
 [Rogozhin](https://github.com/melancholy314/DungeonStroll/wiki/Rogozhin) - программист
  
