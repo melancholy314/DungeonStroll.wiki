@@ -11,7 +11,7 @@
 
 [Ivanov](https://github.com/melancholy314/DungeonStroll/wiki/Ivanov)
 
-[Ragozin](https://github.com/melancholy314/DungeonStroll/wiki/Rogozhin)
+[Rogozhin](https://github.com/melancholy314/DungeonStroll/wiki/Rogozhin)
  
 [Korotaev](https://github.com/melancholy314/DungeonStroll/wiki/Korotaev)
 
