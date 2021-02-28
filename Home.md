@@ -10,7 +10,10 @@
 ## Команда проекта:
 Ivanov
 
-Ragozin 
+Ragozin
+ 
 Korotaev
+
 Egel
+
 Maksimova
