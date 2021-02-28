@@ -5,3 +5,4 @@
 ## Сделал:
 1. Правила работы с репозиторием
 2. Диаграмму структуры репозитория. [Диаграмма](https://inlnk.ru/bnvkl)
+3. Создание [wiki](https://github.com/melancholy314/DungeonStroll/wiki).
