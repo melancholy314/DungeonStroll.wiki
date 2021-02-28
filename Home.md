@@ -61,5 +61,9 @@
 
 [Maksimova](https://github.com/melancholy314/DungeonStroll/wiki/Maksimova) - документовед.
 
+## Правила работы с репозиторием
+
+
+
 ##  Диаграмма структуры репозитория:
 [Диаграмма](https://inlnk.ru/bnvkl).
