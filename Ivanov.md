@@ -6,5 +6,4 @@
 
 Сделал:
 
-1. Работа над Wiki
-2.
+1. Работа над [wiki](https://github.com/melancholy314/DungeonStroll/wiki).
