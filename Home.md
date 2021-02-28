@@ -54,4 +54,4 @@
 
 [Egel](https://github.com/melancholy314/DungeonStroll/wiki/Egel) - тестировщик
 
-[Maksimova](https://github.com/melancholy314/DungeonStroll/wiki/Maksimova) - докуметовед
+[Maksimova](https://github.com/melancholy314/DungeonStroll/wiki/Maksimova) - документовед
