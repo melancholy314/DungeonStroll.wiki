@@ -15,6 +15,6 @@
  
 [Korotaev](https://github.com/melancholy314/DungeonStroll/wiki/Korotaev)
 
-Egel
+[Egel](https://github.com/melancholy314/DungeonStroll/wiki/Egel)
 
-Maksimova
+[Maksimova](https://github.com/melancholy314/DungeonStroll/wiki/Maksimova)
