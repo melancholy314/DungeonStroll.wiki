@@ -7,3 +7,9 @@
 Это крутая игра, бла бла бла
 
 ### Режимы
+## Команда проекта:
+Ivanov
+Ragozin 
+Korotaev
+Egel
+Maksimova
