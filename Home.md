@@ -20,12 +20,12 @@
 
 ## Команда проекта:
 
-[Ivanov](https://github.com/melancholy314/DungeonStroll/wiki/Ivanov)
+[Ivanov](https://github.com/melancholy314/DungeonStroll/wiki/Ivanov) - программист
 
-[Rogozhin](https://github.com/melancholy314/DungeonStroll/wiki/Rogozhin)
+[Rogozhin](https://github.com/melancholy314/DungeonStroll/wiki/Rogozhin) - программист
  
-[Korotaev](https://github.com/melancholy314/DungeonStroll/wiki/Korotaev)
+[Korotaev](https://github.com/melancholy314/DungeonStroll/wiki/Korotaev) - программист
 
-[Egel](https://github.com/melancholy314/DungeonStroll/wiki/Egel)
+[Egel](https://github.com/melancholy314/DungeonStroll/wiki/Egel) - тестировщик
 
-[Maksimova](https://github.com/melancholy314/DungeonStroll/wiki/Maksimova)
+[Maksimova](https://github.com/melancholy314/DungeonStroll/wiki/Maksimova) - докуметовед
