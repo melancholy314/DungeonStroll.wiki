@@ -2,4 +2,4 @@
 Максимова Анна - докуметовед (тел. +7 (926) 233-13-84).
 
 ## Сделала:
-1. Работа над wiki.
+1. Работа над [wiki](https://github.com/melancholy314/DungeonStroll/wiki).
