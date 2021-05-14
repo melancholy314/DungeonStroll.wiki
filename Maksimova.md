@@ -3,4 +3,5 @@
 
 ## Сделала:
 1. Создание [wiki](https://github.com/melancholy314/DungeonStroll/wiki).
-2. 2. Разработка [UseCase](https://user-images.githubusercontent.com/55665750/112487927-2de84000-8d8e-11eb-9440-ee1ba128236f.png)
+2. Разработка UseCase [диаграммы](https://user-images.githubusercontent.com/55665750/112487927-2de84000-8d8e-11eb-9440-ee1ba128236f.png).
+3. Разработка ТЗ.
