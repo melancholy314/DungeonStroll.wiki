@@ -82,3 +82,4 @@
 
 ## Документация
 [Руководство программиста по самой игре](https://github.com/melancholy314/DungeonStroll/blob/documentation/Programmer's%20Guide%20of%20game.docx)
+[Техническое задание](https://github.com/melancholy314/DungeonStroll/blob/documentation/Technical%20Specification.docx)
