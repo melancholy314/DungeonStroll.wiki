@@ -85,4 +85,6 @@
 
 [Руководство программиста по клиенту](https://github.com/melancholy314/DungeonStroll/blob/documentation/Programmer's%20Guide%20of%20client.docx)
 
+[Руководство программиста по серверу](https://github.com/melancholy314/DungeonStroll/blob/documentation/Programmer's%20Guide%20of%20server.docx)
+
 [Техническое задание](https://github.com/melancholy314/DungeonStroll/blob/documentation/Technical%20Specification.docx)
