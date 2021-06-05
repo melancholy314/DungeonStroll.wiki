@@ -89,4 +89,6 @@
 
 [Техническое задание](https://github.com/melancholy314/DungeonStroll/blob/documentation/Technical%20Specification.docx)
 
+[Стратегия тестирования](https://docs.google.com/spreadsheets/d/172EBCVSa8CiWuMY1_iGpbaYQiV4Aw-4D/edit#gid=980227845)
+
 [Блок-схема](https://github.com/melancholy314/DungeonStroll/blob/documentation/Flowchart.docx)
