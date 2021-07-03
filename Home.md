@@ -71,7 +71,7 @@
 [Докер](https://hub.docker.com/repository/docker/dungeonstroll/rep1)
 
 ## UseCase 
-[DUNGEONSTROLL](https://github.com/melancholy314/DungeonStroll/blob/coder-1/1.png)
+[UseCase](https://github.com/melancholy314/DungeonStroll/blob/coder-1/1.png)
 
 ## Диаграмма классов 
 
